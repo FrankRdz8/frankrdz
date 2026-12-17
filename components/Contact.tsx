@@ -90,7 +90,7 @@ export default function Contact({ t }: { t: any }) {
             </div>
 
             <div className="mt-32 pt-8 border-t border-stone-200 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone-400 tracking-wider uppercase">
-                <p>© 2026 Frank Rodríguez. All rights reserved.</p>
+                <p>© 2026 Frank Rodríguez</p>
             </div>
         </section>
     );
