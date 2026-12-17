@@ -112,7 +112,7 @@ export default function ProjectFeature({
     return (
         <section
             id={id}
-            className={`bg-stone-900 text-stone-100 px-6 md:px-12 lg:px-24 ${isCompact ? "py-16 md:py-20" : "py-24 md:py-32"}`}
+            className="bg-stone-900 text-stone-100 px-6 md:px-12 lg:px-24 py-16 md:py-20"
         >
             <div className="max-w-7xl mx-auto">
                 <motion.div
@@ -147,8 +147,8 @@ export default function ProjectFeature({
                         className="grid grid-cols-2 md:grid-cols-4 gap-px bg-stone-800 border border-stone-800 mb-20"
                     >
                         {stats.map((s) => (
-                            <div key={s.label} className="min-w-0 bg-stone-900 px-5 py-6 md:px-8 space-y-1.5">
-                                <div className="break-words text-3xl md:text-4xl font-bold text-white font-mono tabular-nums">{s.value}</div>
+                            <div key={s.label} className="min-w-0 bg-stone-900 px-4 py-6 sm:px-5 md:px-8 space-y-1.5">
+                                <div className="break-words text-2xl sm:text-3xl md:text-4xl font-bold text-white font-mono tabular-nums">{s.value}</div>
                                 <div className="text-[10px] md:text-[11px] uppercase tracking-widest text-stone-500">{s.label}</div>
                             </div>
                         ))}

@@ -9,7 +9,7 @@ import {
   Languages, FileText, Clock, BarChart3,
   Users, ShieldCheck, ArrowLeftRight, DatabaseBackup, TrendingUp, MessageSquareWarning,
   GraduationCap, Landmark, History, Mail, Sparkles, Wrench,
-  Building2, Images, MessageSquare, Palette,
+  Building2, Images, MessageSquare, Palette, CreditCard,
 } from "lucide-react";
 
 const metropolisTechBadges = [
@@ -23,7 +23,7 @@ const solesTechBadges = [
 ];
 
 const almaqTechBadges = ["Next.js 16", "TypeScript", "Tailwind CSS", "Framer Motion", "Web3Forms"];
-const cruzTechBadges = ["SCSS / SASS", "JavaScript", "UI/UX", "Performance Audit"];
+const cruzTechBadges = ["PHP", "MySQL", "SIRO API", "JavaScript", "SCSS / SASS", "UI/UX"];
 
 export default function Home() {
   const [lang, setLang] = useState<"es" | "en">("es");
@@ -48,7 +48,7 @@ export default function Home() {
 
       <ProjectFeature
         id="metropolis"
-        title="Metropolis"
+        title="Metrópolis"
         tag={t.metropolis.tag}
         subtitle={t.metropolis.subtitle}
         stats={t.metropolis.stats}
@@ -131,7 +131,10 @@ export default function Home() {
         stackTag={t.cruzSacrificio.stackTag}
         techBadges={cruzTechBadges}
         modules={t.cruzSacrificio.modules}
-        moduleIcons={[<Palette key="1" className="w-5 h-5" />]}
+        moduleIcons={[
+          <CreditCard key="1" className="w-5 h-5" />,
+          <Palette key="2" className="w-5 h-5" />,
+        ]}
         url="https://cruzdelsacrificio.com.ar/"
         visitText={t.cruzSacrificio.visit}
         size="md"

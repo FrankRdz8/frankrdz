@@ -1,7 +1,7 @@
 export const translations = {
     es: {
         hero: {
-            subtitle: "Full Stack Engineer",
+            subtitle: "Full Stack Developer",
             desc: "Construyo soluciones empresariales y experiencias digitales premium, eligiendo en cada proyecto la tecnología que mejor resuelve el problema. Enfocado en la optimización de rendimiento, arquitecturas escalables y soluciones del mundo real.",
             btnProjects: "Proyectos",
             btnContact: "Contacto",
@@ -10,8 +10,8 @@ export const translations = {
         metropolis: {
             tag: "Full-Stack",
             subtitle: "Sistema de gestión integral para empresas de servicios: centraliza facturación, personal, clientes, reclamos y reportes en un solo lugar, para dejar atrás las planillas sueltas y el trabajo manual repetitivo.",
-            architecture: "Estabilidad y Confiabilidad",
-            archDesc: "Un sistema pensado para crecer junto a tu negocio: seguro, estable, y con mejoras constantes que no interrumpen la operación diaria. Cada cambio se prueba a fondo antes de llegar a producción, para que la empresa se enfoque en su trabajo y no en si el sistema va a fallar.",
+            architecture: "Impacto en el Negocio",
+            archDesc: "Lo que antes se repartía entre planillas, papeles y mails sueltos ahora está en un solo lugar: facturar lleva segundos en vez de días, la asistencia se registra sola y cada reclamo se sigue hasta resolverlo. La empresa dedica menos tiempo a la administración, reduce los errores de la carga manual y toma decisiones con números al día.",
             stackTag: "Tecnología aplicada",
             preview: "[ Vista Previa del Dashboard de Administración ]",
             stats: [
@@ -26,21 +26,21 @@ export const translations = {
                     title: "Facturación en Segundos",
                     desc: "Generá y emití comprobantes con un par de clics, con reportes en PDF listos para enviar. Se terminó armar facturas a mano o perseguir papeles a fin de mes. Factura electrónica válida ante ARCA con CAE automático, sin trámites aparte.",
                     image: "/screenshots/metropolis-facturacion.png",
-                    imageAlt: "Listado de facturas emitidas en Metropolis"
+                    imageAlt: "Listado de facturas emitidas en Metrópolis"
                 },
                 {
                     number: "02",
                     title: "Asistencia con Ubicación Verificada",
                     desc: "Control total de quién trabajó, dónde y cuándo, sin planillas en papel ni controles manuales — el sistema registra la jornada de cada empleado automáticamente.",
                     image: "/screenshots/metropolis-asistencia.png",
-                    imageAlt: "Registro de asistencia con ubicación verificada en Metropolis"
+                    imageAlt: "Registro de asistencia con ubicación verificada en Metrópolis"
                 },
                 {
                     number: "03",
                     title: "Reportes al Instante",
                     desc: "Estadísticas y números del negocio actualizados en tiempo real, sin exportar a Excel ni armar tablas a mano para tomar una decisión.",
                     image: "/screenshots/metropolis-dashboard.png",
-                    imageAlt: "Dashboard de administrador con estadísticas en Metropolis"
+                    imageAlt: "Dashboard de administrador con estadísticas en Metrópolis"
                 }
             ],
             mentionedTag: "Y también incluye",
@@ -82,7 +82,7 @@ export const translations = {
                 { value: "150+", label: "Voluntarios y usuarios gestionados" },
                 { value: "24/7", label: "Disponibilidad, sin depender de que alguien esté conectado" },
                 { value: "100%", label: "De los datos de voluntarios y donantes bajo resguardo" },
-                { value: "Tranquilidad", label: "El equipo no tiene que preocuparse por la seguridad" },
+                { value: "OWASP", label: "Seguridad revisada con el Top 10" },
             ],
             modules: [
                 {
@@ -104,7 +104,7 @@ export const translations = {
                     title: "Capacitación con Evaluaciones",
                     desc: "Cursos con materiales y quizzes autocorregidos (multiple choice y verdadero/falso), con ranking de resultados para seguir el progreso de cada voluntario.",
                     image: "/screenshots/soles-capacitacion.png",
-                    imageAlt: "Quiz de capacitación con resultados en la intranet de Soles"
+                    imageAlt: "Contenido de un curso de capacitación en la intranet de Soles"
                 }
             ],
             mentionedTag: "Y también incluye",
@@ -147,12 +147,19 @@ export const translations = {
             visit: "Visitar Sitio",
         },
         cruzSacrificio: {
-            tag: "Frontend",
-            subtitle: "Renovación de la estética visual del sitio institucional, con rediseño de componentes críticos de navegación y mejoras en SEO y rendimiento.",
+            tag: "Full-Stack",
+            subtitle: "Inscripción y pago online para un instituto terciario, además de la renovación visual del sitio.",
             stackTag: "Tecnología aplicada",
             modules: [
                 {
                     number: "01",
+                    title: "Inscripción y Pago Online",
+                    desc: "Los alumnos se inscriben, cargan su documentación y pagan la matrícula con SIRO (Banco Roela). El comprobante les llega por mail.",
+                    image: "/screenshots/cruz-pagos.png",
+                    imageAlt: "Formulario de inscripción y pago online del Instituto Cruz del Sacrificio"
+                },
+                {
+                    number: "02",
                     title: "Renovación Visual y Rendimiento",
                     desc: "Reestructuración de la arquitectura de estilos SASS/SCSS heredada, con mejora en tiempos de carga, jerarquía visual y posicionamiento en buscadores.",
                     image: "/screenshots/cruzsacrificio.png",
@@ -171,7 +178,7 @@ export const translations = {
     },
     en: {
         hero: {
-            subtitle: "Full Stack Engineer",
+            subtitle: "Full Stack Developer",
             desc: "I build enterprise solutions and premium digital experiences, choosing whatever technology best fits each project. Focused on performance optimization, scalable architectures, and real-world solutions.",
             btnProjects: "Projects",
             btnContact: "Contact",
@@ -180,8 +187,8 @@ export const translations = {
         metropolis: {
             tag: "Full-Stack",
             subtitle: "A complete management system for service companies: invoicing, staff, clients, claims, and reports centralized in one place — leaving scattered spreadsheets and repetitive manual work behind.",
-            architecture: "Reliability & Stability",
-            archDesc: "Built to grow alongside your business: secure, stable, and continuously improved without ever interrupting day-to-day operations. Every change is thoroughly tested before reaching production, so the business can focus on its work instead of worrying whether the system will hold up.",
+            architecture: "Business Impact",
+            archDesc: "What used to be spread across spreadsheets, paperwork, and scattered emails now lives in one place: invoicing takes seconds instead of days, attendance logs itself, and every claim is tracked through to resolution. The company spends less time on admin work, cuts down on manual-entry errors, and makes decisions with up-to-date numbers.",
             stackTag: "Technology Used",
             preview: "[ Administration Dashboard Preview ]",
             stats: [
@@ -196,21 +203,21 @@ export const translations = {
                     title: "Invoicing in Seconds",
                     desc: "Generate and issue invoices in a couple of clicks, with ready-to-send PDF reports. No more building invoices by hand or chasing paperwork at month-end. Valid electronic invoicing with Argentina's tax authority (ARCA), with automatic government authorization — no extra paperwork.",
                     image: "/screenshots/metropolis-facturacion.png",
-                    imageAlt: "List of issued invoices in Metropolis"
+                    imageAlt: "List of issued invoices in Metrópolis"
                 },
                 {
                     number: "02",
                     title: "Attendance with Verified Location",
                     desc: "Know who worked, where, and when — no paper logs or manual checks. The system logs every employee's shift automatically.",
                     image: "/screenshots/metropolis-asistencia.png",
-                    imageAlt: "Attendance record with verified location in Metropolis"
+                    imageAlt: "Attendance record with verified location in Metrópolis"
                 },
                 {
                     number: "03",
                     title: "Instant Reports",
                     desc: "Business stats and numbers updated in real time, without exporting to Excel or building a table by hand to make a decision.",
                     image: "/screenshots/metropolis-dashboard.png",
-                    imageAlt: "Administrator dashboard with statistics in Metropolis"
+                    imageAlt: "Administrator dashboard with statistics in Metrópolis"
                 }
             ],
             mentionedTag: "Also included",
@@ -252,7 +259,7 @@ export const translations = {
                 { value: "150+", label: "Volunteers and users managed" },
                 { value: "24/7", label: "Availability, no one needs to be online for it to work" },
                 { value: "100%", label: "Of volunteer and donor data kept under safeguard" },
-                { value: "Peace of Mind", label: "The team never has to worry about security" },
+                { value: "OWASP", label: "Security reviewed with the Top 10" },
             ],
             modules: [
                 {
@@ -274,7 +281,7 @@ export const translations = {
                     title: "Training with Assessments",
                     desc: "Courses with materials and self-graded quizzes (multiple choice and true/false), with a results ranking to track every volunteer's progress.",
                     image: "/screenshots/soles-capacitacion.png",
-                    imageAlt: "Training quiz with results in the Soles intranet"
+                    imageAlt: "Training course content in the Soles intranet"
                 }
             ],
             mentionedTag: "Also included",
@@ -317,12 +324,19 @@ export const translations = {
             visit: "Visit Site",
         },
         cruzSacrificio: {
-            tag: "Frontend",
-            subtitle: "A visual aesthetic renovation of the institutional site, with redesigned critical navigation components and improved SEO and performance.",
+            tag: "Full-Stack",
+            subtitle: "Online enrollment and payment for a higher education institute, plus a visual renovation of its site.",
             stackTag: "Technology Used",
             modules: [
                 {
                     number: "01",
+                    title: "Online Enrollment & Payment",
+                    desc: "Students enroll, upload their documents, and pay their fee through SIRO (Banco Roela). The receipt arrives by email.",
+                    image: "/screenshots/cruz-pagos.png",
+                    imageAlt: "Instituto Cruz del Sacrificio online enrollment and payment form"
+                },
+                {
+                    number: "02",
                     title: "Visual Renovation & Performance",
                     desc: "Restructuring of the inherited SASS/SCSS styling architecture, with improved loading speeds, visual hierarchy, and search engine ranking.",
                     image: "/screenshots/cruzsacrificio.png",
