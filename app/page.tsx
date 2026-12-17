@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
 import Hero from "@/components/Hero";
 import ProjectFeature from "@/components/ProjectFeature";
 import Contact from "@/components/Contact";
 import { translations } from "@/components/translations";
+import { useLanguage } from "@/components/useLanguage";
 import {
   Languages, FileText, Clock, BarChart3,
   Users, ShieldCheck, ArrowLeftRight, DatabaseBackup, TrendingUp, MessageSquareWarning,
@@ -26,11 +26,11 @@ const almaqTechBadges = ["Next.js 16", "TypeScript", "Tailwind CSS", "Framer Mot
 const cruzTechBadges = ["PHP", "MySQL", "SIRO API", "JavaScript", "SCSS / SASS", "UI/UX"];
 
 export default function Home() {
-  const [lang, setLang] = useState<"es" | "en">("es");
+  const [lang, setLang] = useLanguage();
   const t = translations[lang];
 
   const toggleLanguage = () => {
-    setLang((prev) => (prev === "es" ? "en" : "es"));
+    setLang(lang === "es" ? "en" : "es");
   };
 
   return (
